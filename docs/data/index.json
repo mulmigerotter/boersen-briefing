@@ -1,6 +1,12 @@
 {
- "updated": "2026-11-27T22:31:14Z",
+ "updated": "2026-11-30T22:43:38Z",
  "days": [
+  {
+   "date": "2026-11-30",
+   "kind": "tag",
+   "headline": "DAX kaum verändert – Infineon vorn, MTU Aero Engines hinten",
+   "dax": -0.27
+  },
   {
    "date": "2026-11-27",
    "kind": "tag",
