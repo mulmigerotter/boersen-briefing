@@ -1,6 +1,12 @@
 {
- "updated": "2026-11-30T22:43:38Z",
+ "updated": "2026-12-01T23:16:13Z",
  "days": [
+  {
+   "date": "2026-12-01",
+   "kind": "tag",
+   "headline": "DAX kaum verändert",
+   "dax": -0.27
+  },
   {
    "date": "2026-11-30",
    "kind": "tag",
