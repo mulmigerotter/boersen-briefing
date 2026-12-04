@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-03T23:16:41Z",
+ "updated": "2026-12-04T22:30:42Z",
  "days": [
+  {
+   "date": "2026-12-04",
+   "kind": "tag",
+   "headline": "DAX steigt um 0,4 % – Rheinmetall vorn, Hochtief hinten",
+   "dax": 0.4
+  },
   {
    "date": "2026-12-03",
    "kind": "tag",
