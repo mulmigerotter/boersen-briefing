@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-04T22:30:42Z",
+ "updated": "2026-12-07T22:38:29Z",
  "days": [
+  {
+   "date": "2026-12-07",
+   "kind": "tag",
+   "headline": "DAX fällt um 0,5 % – Münchener Rück vorn, Infineon hinten",
+   "dax": -0.45
+  },
   {
    "date": "2026-12-04",
    "kind": "tag",
