@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-07T22:38:29Z",
+ "updated": "2026-12-08T22:31:47Z",
  "days": [
+  {
+   "date": "2026-12-08",
+   "kind": "tag",
+   "headline": "DAX kaum verändert – Scout24 vorn, Beiersdorf hinten",
+   "dax": -0.16
+  },
   {
    "date": "2026-12-07",
    "kind": "tag",
