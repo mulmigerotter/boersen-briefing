@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-10T09:59:17Z",
+ "updated": "2026-12-11T11:08:22Z",
  "days": [
+  {
+   "date": "2026-12-11",
+   "kind": "tag",
+   "headline": "DAX fällt um 1,8 % – Volkswagen Vz. vorn, Siemens hinten",
+   "dax": -1.81
+  },
   {
    "date": "2026-12-10",
    "kind": "tag",
