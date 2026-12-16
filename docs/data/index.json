@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-15T15:42:19Z",
+ "updated": "2026-12-16T09:39:04Z",
  "days": [
+  {
+   "date": "2026-12-16",
+   "kind": "tag",
+   "headline": "DAX fällt um 1,4 % – Infineon vorn, Volkswagen Vz. hinten",
+   "dax": -1.35
+  },
   {
    "date": "2026-12-15",
    "kind": "tag",
