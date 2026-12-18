@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-16T09:39:04Z",
+ "updated": "2026-12-18T00:58:55Z",
  "days": [
+  {
+   "date": "2026-12-17",
+   "kind": "tag",
+   "headline": "DAX fällt um 1,3 %",
+   "dax": -1.27
+  },
   {
    "date": "2026-12-16",
    "kind": "tag",
