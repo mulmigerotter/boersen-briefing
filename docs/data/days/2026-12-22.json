@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-22",
+ "kind": "tag",
+ "headline": "DAX steigt um 1,3 %",
+ "updatedAt": "2026-12-23T01:41:56Z",
+ "indices": [
+  {
+   "name": "DAX",
+   "value": "25.787 Pkt.",
+   "change": 1.26,
+   "note": "Stand 21.12."
+  },
+  {
+   "name": "Dow Jones",
+   "value": "49.781 Pkt.",
+   "change": -0.04,
+   "note": "Schluss"
+  },
+  {
+   "name": "S&P 500",
+   "value": "7.318 Pkt.",
+   "change": -0.42,
+   "note": "Schluss"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24.746 Pkt.",
+   "change": -1.08,
+   "note": "Schluss"
+  }
+ ],
+ "top": null,
+ "flop": null,
+ "picks5": [],
+ "ranking": [
+  {
+   "name": "Microsoft",
+   "score": 63.1,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Broadcom",
+   "score": 62.9,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Amazon",
+   "score": 60.5,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Infineon",
+   "score": 58.2,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Nvidia",
+   "score": 56.4,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "SAP",
+   "score": 56.1,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Meta",
+   "score": 56.1,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Deutsche Telekom",
+   "score": 55.3,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Scout24",
+   "score": 55.3,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Fresenius",
+   "score": 54.0,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Siemens Energy",
+   "score": 53.5,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "RWE",
+   "score": 52.3,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Alphabet",
+   "score": 51.1,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Zalando",
+   "score": 50.7,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Rheinmetall",
+   "score": 50.6,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  }
+ ],
+ "rechnerStand": "Stand: Schlusskurse vom 22.12.2026, 48 Aktien geprüft",
+ "text": "**📊 Das war heute wichtig**\n- DAX 25.787 Pkt. (+1,26 %) · Dow Jones 49.781 Pkt. (−0,04 %) · S&P 500 7.318 Pkt. (−0,42 %) · Nasdaq 24.746 Pkt. (−1,08 %)\n\n**ℹ️ So entsteht diese Seite**\nEin Programm rechnet jeden Handelstag automatisch mit Kursen und Analystendaten von Yahoo Finance. Gründe für Kursbewegungen kennt es nicht – dafür lohnt ein Blick in die Nachrichten.",
+ "sources": [
+  {
+   "title": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/"
+  }
+ ]
+}
