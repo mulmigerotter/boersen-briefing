@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-24T01:49:00Z",
+ "updated": "2026-12-25T01:42:26Z",
  "days": [
+  {
+   "date": "2026-12-24",
+   "kind": "tag",
+   "headline": "DAX steigt um 1,4 %",
+   "dax": 1.41
+  },
   {
    "date": "2026-12-23",
    "kind": "tag",
