@@ -1,6 +1,6 @@
 {
  "ADS.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 196.83333,
   "n_analysts": 30,
   "currency": "EUR",
@@ -11,7 +11,7 @@
   ]
  },
  "AIR.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": null,
   "n_analysts": 0,
   "currency": "EUR",
@@ -20,7 +20,7 @@
   ]
  },
  "ALV.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 462.1731,
   "n_analysts": 17,
   "currency": "EUR",
@@ -31,7 +31,7 @@
   ]
  },
  "BAS.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 54.0,
   "n_analysts": 19,
   "currency": "EUR",
@@ -42,7 +42,7 @@
   ]
  },
  "BAYN.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 63.30556,
   "n_analysts": 18,
   "currency": "EUR",
@@ -53,7 +53,7 @@
   ]
  },
  "BEI.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 80.61905,
   "n_analysts": 21,
   "currency": "EUR",
@@ -64,7 +64,7 @@
   ]
  },
  "BMW.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 64.485,
   "n_analysts": 20,
   "currency": "EUR",
@@ -75,7 +75,7 @@
   ]
  },
  "BNR.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 58.73333,
   "n_analysts": 15,
   "currency": "EUR",
@@ -86,7 +86,7 @@
   ]
  },
  "CBK.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 40.35385,
   "n_analysts": 13,
   "currency": "EUR",
@@ -97,7 +97,7 @@
   ]
  },
  "CON.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 81.66667,
   "n_analysts": 12,
   "currency": "EUR",
@@ -108,7 +108,7 @@
   ]
  },
  "DTG.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 50.64444,
   "n_analysts": 18,
   "currency": "EUR",
@@ -119,18 +119,18 @@
   ]
  },
  "DBK.DE": {
-  "updated": "2026-12-24",
-  "target": 35.59722,
-  "n_analysts": 18,
+  "updated": "2026-12-26",
+  "target": 37.05,
+  "n_analysts": 17,
   "currency": "EUR",
-  "buy_share": 0.5,
-  "n_ratings": 18,
+  "buy_share": 0.5294117647058824,
+  "n_ratings": 17,
   "earnings": [
    "2027-01-28"
   ]
  },
  "DB1.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 324.2143,
   "n_analysts": 14,
   "currency": "EUR",
@@ -141,7 +141,7 @@
   ]
  },
  "DTE.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 34.75556,
   "n_analysts": 18,
   "currency": "EUR",
@@ -152,7 +152,7 @@
   ]
  },
  "DHL.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 60.4,
   "n_analysts": 19,
   "currency": "EUR",
@@ -163,8 +163,8 @@
   ]
  },
  "EOAN.DE": {
-  "updated": "2026-12-24",
-  "target": 21.06544,
+  "updated": "2026-12-26",
+  "target": 21.17261,
   "n_analysts": 18,
   "currency": "EUR",
   "buy_share": 0.5555555555555556,
@@ -174,7 +174,7 @@
   ]
  },
  "FRE.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 61.6,
   "n_analysts": 14,
   "currency": "EUR",
@@ -185,7 +185,7 @@
   ]
  },
  "FME.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 38.56176,
   "n_analysts": 17,
   "currency": "EUR",
@@ -196,7 +196,7 @@
   ]
  },
  "G1A.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 74.58824,
   "n_analysts": 17,
   "currency": "EUR",
@@ -207,7 +207,7 @@
   ]
  },
  "HNR1.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 292.73334,
   "n_analysts": 15,
   "currency": "EUR",
@@ -218,7 +218,7 @@
   ]
  },
  "HEI.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 210.94737,
   "n_analysts": 19,
   "currency": "EUR",
@@ -229,7 +229,7 @@
   ]
  },
  "HEN3.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 85.35556,
   "n_analysts": 18,
   "currency": "EUR",
@@ -240,7 +240,7 @@
   ]
  },
  "HOT.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 436.30908,
   "n_analysts": 11,
   "currency": "EUR",
@@ -251,7 +251,7 @@
   ]
  },
  "IFX.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 78.28,
   "n_analysts": 25,
   "currency": "EUR",
@@ -262,7 +262,7 @@
   ]
  },
  "MBG.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 46.37571,
   "n_analysts": 21,
   "currency": "EUR",
@@ -273,7 +273,7 @@
   ]
  },
  "MRK.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 167.6,
   "n_analysts": 15,
   "currency": "EUR",
@@ -284,9 +284,9 @@
   ]
  },
  "MTX.DE": {
-  "updated": "2026-12-24",
-  "target": 403.07144,
-  "n_analysts": 14,
+  "updated": "2026-12-26",
+  "target": 406.86667,
+  "n_analysts": 15,
   "currency": "EUR",
   "buy_share": 0.4666666666666667,
   "n_ratings": 15,
@@ -295,7 +295,7 @@
   ]
  },
  "MUV2.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 565.1875,
   "n_analysts": 16,
   "currency": "EUR",
@@ -306,7 +306,7 @@
   ]
  },
  "QIA.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 44.0,
   "n_analysts": 5,
   "currency": "EUR",
@@ -317,7 +317,7 @@
   ]
  },
  "RHM.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 1146.909,
   "n_analysts": 22,
   "currency": "EUR",
@@ -328,7 +328,7 @@
   ]
  },
  "RWE.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 71.08889,
   "n_analysts": 18,
   "currency": "EUR",
@@ -339,7 +339,7 @@
   ]
  },
  "SAP.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 243.94963,
   "n_analysts": 27,
   "currency": "EUR",
@@ -350,7 +350,7 @@
   ]
  },
  "G24.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 108.01667,
   "n_analysts": 18,
   "currency": "EUR",
@@ -361,7 +361,7 @@
   ]
  },
  "SIE.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 306.58682,
   "n_analysts": 22,
   "currency": "EUR",
@@ -372,8 +372,8 @@
   ]
  },
  "ENR.DE": {
-  "updated": "2026-12-24",
-  "target": 189.13893,
+  "updated": "2026-12-26",
+  "target": 190.065,
   "n_analysts": 28,
   "currency": "EUR",
   "buy_share": 0.8928571428571429,
@@ -383,18 +383,18 @@
   ]
  },
  "SHL.DE": {
-  "updated": "2026-12-24",
-  "target": 47.92,
-  "n_analysts": 20,
+  "updated": "2026-12-26",
+  "target": 47.66667,
+  "n_analysts": 18,
   "currency": "EUR",
-  "buy_share": 0.6,
-  "n_ratings": 20,
+  "buy_share": 0.6111111111111112,
+  "n_ratings": 18,
   "earnings": [
    "2027-02-04"
   ]
  },
  "SY1.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 106.39286,
   "n_analysts": 14,
   "currency": "EUR",
@@ -405,7 +405,7 @@
   ]
  },
  "VOW3.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 93.57778,
   "n_analysts": 18,
   "currency": "EUR",
@@ -416,7 +416,7 @@
   ]
  },
  "VNA.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 21.64,
   "n_analysts": 15,
   "currency": "EUR",
@@ -427,7 +427,7 @@
   ]
  },
  "ZAL.DE": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 35.69565,
   "n_analysts": 23,
   "currency": "EUR",
@@ -438,9 +438,9 @@
   ]
  },
  "NVDA": {
-  "updated": "2026-12-24",
-  "target": 231.21103,
-  "n_analysts": 58,
+  "updated": "2026-12-26",
+  "target": 233.3939,
+  "n_analysts": 59,
   "currency": "USD",
   "buy_share": 0.7846153846153846,
   "n_ratings": 65,
@@ -449,7 +449,7 @@
   ]
  },
  "AAPL": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 350.33212,
   "n_analysts": 38,
   "currency": "USD",
@@ -460,7 +460,7 @@
   ]
  },
  "MSFT": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 635.32465,
   "n_analysts": 54,
   "currency": "USD",
@@ -471,7 +471,7 @@
   ]
  },
  "AMZN": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 327.2036,
   "n_analysts": 61,
   "currency": "USD",
@@ -482,7 +482,7 @@
   ]
  },
  "GOOGL": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 391.76465,
   "n_analysts": 56,
   "currency": "USD",
@@ -493,7 +493,7 @@
   ]
  },
  "META": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 840.88336,
   "n_analysts": 59,
   "currency": "USD",
@@ -504,7 +504,7 @@
   ]
  },
  "TSLA": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 407.37326,
   "n_analysts": 43,
   "currency": "USD",
@@ -515,7 +515,7 @@
   ]
  },
  "AVGO": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "target": 502.06512,
   "n_analysts": 47,
   "currency": "USD",
