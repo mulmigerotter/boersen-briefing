@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-31",
+ "kind": "tag",
+ "headline": "DAX steigt um 0,3 %",
+ "updatedAt": "2027-01-01T02:06:08Z",
+ "indices": [
+  {
+   "name": "DAX",
+   "value": "26.585 Pkt.",
+   "change": 0.35,
+   "note": "Stand 30.12."
+  },
+  {
+   "name": "Dow Jones",
+   "value": "49.521 Pkt.",
+   "change": -0.88,
+   "note": "Schluss"
+  },
+  {
+   "name": "S&P 500",
+   "value": "7.266 Pkt.",
+   "change": -0.9,
+   "note": "Schluss"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24.493 Pkt.",
+   "change": -0.96,
+   "note": "Schluss"
+  }
+ ],
+ "top": null,
+ "flop": null,
+ "picks5": [],
+ "ranking": [
+  {
+   "name": "Broadcom",
+   "score": 64.1,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Microsoft",
+   "score": 64.0,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Infineon",
+   "score": 61.8,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Meta",
+   "score": 57.2,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Amazon",
+   "score": 57.1,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Scout24",
+   "score": 54.7,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "SAP",
+   "score": 53.8,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Deutsche Telekom",
+   "score": 53.1,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Fresenius",
+   "score": 53.0,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Siemens Energy",
+   "score": 52.2,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "RWE",
+   "score": 51.0,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Zalando",
+   "score": 49.5,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Bayer",
+   "score": 49.0,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Heidelberg Materials",
+   "score": 47.1,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  },
+  {
+   "name": "Nvidia",
+   "score": 46.4,
+   "excluded": true,
+   "reason": "kein aktueller Kurs"
+  }
+ ],
+ "rechnerStand": "Stand: Schlusskurse vom 31.12.2026, 48 Aktien geprüft",
+ "text": "**📊 Das war heute wichtig**\n- DAX 26.585 Pkt. (+0,35 %) · Dow Jones 49.521 Pkt. (−0,88 %) · S&P 500 7.266 Pkt. (−0,90 %) · Nasdaq 24.493 Pkt. (−0,96 %)\n\n**ℹ️ So entsteht diese Seite**\nEin Programm rechnet jeden Handelstag automatisch mit Kursen und Analystendaten von Yahoo Finance. Gründe für Kursbewegungen kennt es nicht – dafür lohnt ein Blick in die Nachrichten.",
+ "sources": [
+  {
+   "title": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/"
+  }
+ ]
+}
